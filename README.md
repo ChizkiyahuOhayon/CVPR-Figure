@@ -17,6 +17,10 @@ Four of the templates in [`templates/`](templates/), as rendered. Every box, arr
 
 Write a short spec, or point it at your model code, and get a figure that opens as native shapes in Visio and PowerPoint, plus PDF for LaTeX and 600 dpi PNG. The palette, type sizes, stroke weights, corner radii and padding were measured out of the vector content of 349 published figure PDFs.
 
+> **Short on time?** Send us your method section and we'll draw the figure. AI drafts it and a person checks it against your text. You see it first, and pay $49 only if you want the files. [See how it works](https://figures.arete-robotics.com/?utm_source=github)
+>
+> **Before you submit,** check your [figures](https://figures.arete-robotics.com/check?utm_source=github) and your [references](https://figures.arete-robotics.com/check/references?utm_source=github). Both are free.
+
 ## Install
 
 ### As a Claude Code skill (recommended)

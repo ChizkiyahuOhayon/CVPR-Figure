@@ -191,6 +191,10 @@ python3 scripts/export_pptx.py build/quickstart.pptx --width 496.8   # 无损导
 
 ---
 
+> **赶时间？** 把方法部分发给我们，我们替你画。AI 出稿，人对着你的原文核一遍。先看图，想要文件再付 $49。[看看怎么做](https://figures.arete-robotics.com/zh?utm_source=github)
+>
+> **投稿之前，** 免费查一遍[图](https://figures.arete-robotics.com/zh/check?utm_source=github)和[参考文献](https://figures.arete-robotics.com/zh/check/references?utm_source=github)。
+
 ## 安装
 
 ### 作为 Claude Code skill（推荐）
